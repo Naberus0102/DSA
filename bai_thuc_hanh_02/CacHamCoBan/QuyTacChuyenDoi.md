@@ -12,3 +12,6 @@ Node *truoc(Llist L, Node *q) {
         pp = pp->link
     return pp;
 }
+
+
+Để chuyển tử dslk đơn sang kép thì chỉ cần chú ý thêm prev và cái nào là link thì thành next là được

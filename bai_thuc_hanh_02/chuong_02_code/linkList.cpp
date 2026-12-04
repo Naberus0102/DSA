@@ -29,7 +29,7 @@ void initList(LList *L) {
 
 int emptyList(LList L) {
 	if(L.spt == 0) return 1;
-	else return 0;
+	return 0;
 }
 
 void insertTail(LList *L, DataSV x) {

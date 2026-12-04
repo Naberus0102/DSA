@@ -1,5 +1,5 @@
 // Last in first out
-void insertHead(LList *L, Data x){
+void insertHead(LList *L, DataSV x){
     Node *pp;
     pp = (Node*)malloc(sizeof(Node)); // Cấp bộ nhớ để tạo Node mới pp
     pp->infor = x; // Gán thông tin Data x vào infor của node pp
