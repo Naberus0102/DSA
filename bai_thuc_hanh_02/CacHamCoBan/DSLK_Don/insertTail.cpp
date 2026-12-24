@@ -9,8 +9,8 @@ void insertTail(LList *L, Data x){
         L->pTail = pp;
     }
     else{
-        L->pTail->link = pp; // Node cuối gắn vào pp (cái mà pTail đang link tới)
-        L->pTail = pp; // pTail link vào pp
+        L->pTail->link = pp; 
+        L->pTail = pp; 
     }
     L->spt++;
 }
